@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "element-source": "workspace:*",
-    "svelte": "^5.53.10"
+    "svelte": "^5.55.7"
   },
   "devDependencies": {
     "@capacitor/cli": "^7.0.0",
